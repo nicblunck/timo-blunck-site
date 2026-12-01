@@ -90,7 +90,7 @@ Wichtig sind drei Angaben: **Preis**, **in welchen Shops**, **bis wann**.
   versteckt, Elemente mit `no-promo` sind sichtbar. Das Script entfernt `promo-off`,
   wenn die Aktion läuft.
 - Vor dem Einschalten **in den Shops prüfen**, ob der Preis dort wirklich angezeigt
-  wird (Amazon Kindle `B0GX2Z6HXD`, Thalia, genialokal, Emons). Nichts versprechen,
+  wird (Amazon Kindle `B0GX2Z6HXD`, Hugendubel, genialokal, Emons). Nichts versprechen,
   was die Shops nicht zeigen.
 - Gilt die Aktion **nur bei Amazon**: Texte sagen „bei Amazon“, der große Button
   führt zum Kindle-E-Book, die Shop-Buttons darunter zum **Taschenbuch** (so ist es
@@ -117,7 +117,11 @@ Wichtig sind drei Angaben: **Preis**, **in welchen Shops**, **bis wann**.
 - Cover-Lettering, Pfeil und Buchrücken-Schrift sind aus dem Original-Cover
   nachgezeichnete SVGs. Das Buch ist ein **Taschenbuch mit schwarzem Rücken**.
 - Shop-Logos liegen in `assets/images/neonbaby/logos/` (von den Shop-Websites).
-  Hugendubel wurde durch Thalia ersetzt, weil die Hugendubel-Website gestört war.
+  Im Nov. 2026 war Hugendubel kurz durch Thalia ersetzt (Hugendubel-Website gestört);
+  seit Dez. 2026 wieder Hugendubel. Shop-Buttons jetzt: Amazon, Hugendubel, genialokal,
+  Thalia (Emons-Button entfernt). Der große grüne Button (und „Weiterlesen“ am Ende der
+  Leseprobe) führt zu **Hugendubel**, weil Emons die Aktion mit Hugendubel macht
+  (`main.href = LINKS[fmt].hugendubel` im Script).
 
 ## Wo was liegt (für Neugierige)
 
