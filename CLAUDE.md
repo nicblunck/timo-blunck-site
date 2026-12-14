@@ -98,7 +98,7 @@ Wichtig sind drei Angaben: **Preis**, **in welchen Shops**, **bis wann**.
   die „bei Amazon“-Texte (Hinweisleiste, Preisnotiz, Sticker, Faktenkasten,
   Schlussabschnitt, Leseprobe-Ende) anpassen und Shop-Buttons dem Format folgen lassen.
 - Vorschaubild für Social Media (`og:image` im `<head>`):
-  `neon-baby-og.jpg` = mit „E-Book nur 4,99 €“, `neon-baby-og-2.jpg` = ohne Preis.
+  `neon-baby-og-promo.jpg` = mit Preis (4,99 € statt 13,99 €, Aktion bis 31. Dezember), `neon-baby-og-3.jpg` = ohne Preis (3D-Buch mit Rücken). Ältere Bilder: `neon-baby-og.jpg`, `neon-baby-og-2.jpg`.
   Bei Aktion an das Bild mit Preis eintragen, bei Aktion aus das ohne. Auch
   `<title>` und die Beschreibungen im `<head>` passend mit/ohne Preis formulieren.
 - Danach in der Vorschau prüfen, dass kein falscher Preis sichtbar ist, dann
