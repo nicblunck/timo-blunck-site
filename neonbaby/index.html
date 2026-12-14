@@ -149,7 +149,7 @@ h2{font-weight:500;font-size:clamp(32px,6vw,48px);line-height:1.08;letter-spacin
 .quote cite{display:flex;align-items:center;justify-content:center;gap:12px;font-style:normal;font-size:15px;color:var(--n-text-2)}
 .quote cite::before{content:"";width:24px;height:1px;background:var(--n-text-2)}
 .quote cite b{color:var(--n-text);font-weight:500}
-.proof__facts{list-style:none;margin:var(--s6) 0 0;padding:var(--s5) 0 0;border-top:1px solid var(--n-line);display:grid;gap:12px;font-size:14px;color:var(--n-text-2);text-align:center}
+.proof__facts{list-style:none;margin:var(--s6) 0 0;padding:var(--s5) 0 0;border-top:1px solid var(--n-line);display:grid;gap:12px;font-size:18px;color:var(--n-text-2);text-align:center}
 .proof__facts b{color:var(--n-text);font-weight:500}
 .story__grid{display:grid;gap:var(--s6)}
 .story p{margin:0 0 var(--s4);font-size:17px;color:var(--text-2)}
@@ -161,6 +161,7 @@ h2{font-weight:500;font-size:clamp(32px,6vw,48px);line-height:1.08;letter-spacin
 .facts span:last-child{font-weight:500;text-align:right}
 .fans{margin:var(--s5) 0 0;max-width:30ch;text-align:center;font-size:15px;color:var(--text-2);line-height:1.5}
 .fans b{color:var(--text);font-weight:500}
+.fans--award{margin-top:var(--s3);max-width:34ch;font-size:14px}
 
 /* reading samples */
 .samples{background:var(--raised)}
@@ -246,7 +247,7 @@ footer nav{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bo
   .samples__grid{grid-template-columns:repeat(4,1fr);gap:var(--s6) var(--s5)}
   .mb{--w:176px}
   .shops{grid-template-columns:repeat(4,1fr)}
-  .proof__facts{grid-template-columns:1fr 1fr;gap:var(--s6)}
+  .proof__facts{font-size:20px}
   .tagline{font-size:40px}
 }
 @media (min-width:960px){
@@ -549,6 +550,7 @@ c12 8 23 15 23 15 0 -1 0 -2 -1 -4 -1 -5 -4 -27 -3 -28 0 -1 5 5 21 26 7 10
         </div>
       </div>
       <p class="fans">Für Fans von <b>Squid Game</b>, <b>The Big Lebowski</b> und <b>Quentin Tarantino</b></p>
+      <p class="fans fans--award">Der Vorgänger »Ein kleines Lied über das Sterben« stand auf der <b>Shortlist des Viktor Crime Award 2026</b>, gestiftet von<br><b>Sebastian Fitzek</b></p>
     </div>
   </div>
 </header>
@@ -560,7 +562,6 @@ c12 8 23 15 23 15 0 -1 0 -2 -1 -4 -1 -5 -4 -27 -3 -28 0 -1 5 5 21 26 7 10
       <cite><span><b>Joachim Feldmann</b>, CrimeMag</span></cite>
     </blockquote>
     <ul class="proof__facts">
-      <li>Der Vorgänger »Ein kleines Lied über das Sterben« stand auf der <b>Shortlist des Viktor Crime Award 2026</b></li>
       <li>Tom Mangolds zweiter Fall, <b>auch einzeln lesbar</b></li>
     </ul>
   </div>
